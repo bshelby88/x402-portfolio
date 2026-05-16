@@ -1,0 +1,33 @@
+# Royal Agentic — x402 Portfolio
+
+> Seven production-live x402 paid HTTP APIs on Base mainnet. AI agents can pay USDC (~2s settlement) to use specialized capabilities without API keys, accounts, or pre-funding.
+
+All services use `@x402/express` middleware with the Coinbase CDP facilitator on `eip155:8453` (Base mainnet). Single receive wallet: `0x9e6A0CE78Bb2915d0758cc6A1cE8eA77f1B71770`.
+
+## Services
+
+- [TradingAgents x402](https://tradingagents-x402.fly.dev): Multi-agent LLM ticker consensus — POST /api/analyze-ticker — $1.00 USDC. Five specialist analysts (fundamentals, sentiment, news, technical) + bullish/bearish debate + trader synthesis + risk review + portfolio-manager final decision. Returns BUY/HOLD/SELL with full per-agent reports. Powered by TauricResearch/TradingAgents (arXiv:2412.20138).
+- [Sentry Forge x402](https://sentry-forge-x402.fly.dev): Consumer-debt dispute pack — POST /api/dispute-pack — $0.50 USDC. Returns an 8-file pack: collector + original-creditor dispute letters, CFPB complaints, credit-bureau disputes, court-records search guide, action checklist, evidence inventory. FDCPA/FCRA-grounded.
+- [Royal Ruby x402](https://royal-ruby-x402.fly.dev): US consumer-rights law citations — POST /api/law-lookup — $0.05 USDC. Citations + plain-English summaries of FCRA, FDCPA, TILA, state UDAP statutes, debt-collection rules, credit-reporting timelines. Information-only, not legal advice.
+- [Vault Pro x402](https://vault-pro-x402.fly.dev): Obsidian project + agent scaffolder — POST /api/scaffold-project | POST /api/scaffold-agent — $0.05 USDC each. Returns complete markdown (frontmatter + Goal + Success criteria + Decomposition table) fitted to the Vault Pro 70-Templates structure.
+- [Nano Banana x402](https://nanobanana-x402.fly.dev): Paid Gemini image generation — POST /api/generate-image | POST /api/edit-image — $0.02 USDC each. Wraps gemini-3.1-flash-image-preview. Returns base64 PNG, 10 aspect ratios.
+- [Power Pack x402](https://power-pack-x402.fly.dev): Outreach email scorer (Claude Haiku 4.5) — POST /api/score-email — $0.01 USDC. Scores subject + body quality, predicted open rate, spam risk, tone, length, personalization, CTA clarity. Returns top-3 improvements + rewritten subject.
+- [SupraPack x402](https://suprapack-x402.fly.dev): Claude skill discovery — POST /api/find-skill — $0.01 USDC. Keyword search over 531-skill curated bundle. Returns matching skills with full markdown, quality score, categories, source repo. Optional min_quality, categories, limit filters.
+
+## Discovery
+
+Every endpoint emits a full Bazaar discovery extension in its 402 response with `accepts` block, input/output schemas, and worked example. Agents that browse the x402 Bazaar auto-find these by capability.
+
+To inspect a 402 challenge:
+
+```bash
+curl -sI -X POST https://tradingagents-x402.fly.dev/api/analyze-ticker \
+  -H 'content-type: application/json' \
+  | awk '/^payment-required:/ {print $2}' | tr -d '\r' | base64 -d | jq
+```
+
+## Source
+
+All seven repos are public under https://github.com/bshelby88.
+
+Contact: jadedfocus@gmail.com
