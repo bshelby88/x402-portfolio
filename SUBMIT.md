@@ -1,69 +1,102 @@
-# Distribution Runbook — getting the 7 services indexed
+# Distribution Runbook — getting the 13 live services indexed
 
-Most of the listings below take 2-5 minutes each. Order is roughly by reach.
+Most listings take 2-5 minutes each. Order is roughly by reach.
+All prices below were live-verified from the services' own 402 challenges on 2026-09-10.
+Single receive wallet: `0x7861DB4EfC14A1ed5dd8C96c528A3796560F1393`. Network: Base mainnet (`eip155:8453`). Operator: Royal Agentic Enterprises / Bryant Shelby / jadedfocus@gmail.com.
 
-## 1. x402.org/ecosystem (Google Form, ~5 min × 7)
-
-Submit each service separately to the official ecosystem form:
+## 1. x402.org/ecosystem (Google Form, ~5 min × 13)
 
 **Form:** https://docs.google.com/forms/d/e/1FAIpQLSc2rlaeH31rZpJ_RFNL7egxi9fYTEUjW9r2kwkhd2pMae2dog/viewform
 
-Use the field values below for each service. Single-wallet attribution: `0x9e6A0CE78Bb2915d0758cc6A1cE8eA77f1B71770`. Network: `Base mainnet` (`eip155:8453`). Operator: `Royal Agentic Enterprises` / `Bryant Shelby` / `jadedfocus@gmail.com`.
-
-### TradingAgents x402
-
-- **Name:** TradingAgents x402
-- **URL:** https://tradingagents-x402.fly.dev
-- **Source:** https://github.com/bshelby88/tradingagents-x402
-- **Description:** Multi-agent LLM ticker consensus. Five specialist analysts (fundamentals, sentiment, news, technical) plus bullish-vs-bearish researcher debate, trader synthesis, risk-management review, and portfolio-manager final BUY/HOLD/SELL decision. Powered by TauricResearch/TradingAgents (arXiv:2412.20138). Pay $1.00 USDC, get a full multi-agent rec with confidence and per-agent reports.
+### BriefSnap x402
+- **Name:** BriefSnap x402
+- **URL:** https://briefsnap-x402.fly.dev
+- **Source:** https://github.com/bshelby88/briefsnap-x402
+- **Description:** Document briefing for AI agents. Four paid routes: summarize, extract-actions, eli5, compare-docs. One call turns a long document into a brief with named action items.
 - **Pricing:** $1.00 USDC per call
 
-### Sentry Forge x402
+### Lingua x402
+- **Name:** Lingua x402
+- **URL:** https://lingua-x402.fly.dev
+- **Source:** https://github.com/bshelby88/lingua-x402
+- **Description:** Context-aware translation with register and tone control. Built for agents that need publication-quality localization without an account or pre-funded API key.
+- **Pricing:** $1.00 USDC per call
 
+### Royal-Feel x402
+- **Name:** Royal-Feel x402
+- **URL:** https://royal-feel-x402.fly.dev
+- **Source:** https://github.com/bshelby88/royal-feel-x402
+- **Description:** Copy feel-linter: tone, spam-risk, CTA clarity with per-line rewrite suggestions. Batch endpoint lints many variants in one call.
+- **Pricing:** $2.00 USDC per call
+
+### Dispute Forge x402
+- **Name:** Dispute Forge x402
+- **URL:** https://dispute-forge-x402.fly.dev
+- **Source:** https://github.com/bshelby88/dispute-forge-x402
+- **Description:** Full consumer-debt dispute pack generator (FDCPA/FCRA-grounded): collector + original-creditor letters, CFPB complaints, credit-bureau disputes, evidence inventory.
+- **Pricing:** $0.75 USDC per call
+
+### Sentry Forge x402
 - **Name:** Sentry Forge x402
 - **URL:** https://sentry-forge-x402.fly.dev
 - **Source:** https://github.com/bshelby88/sentry-forge-x402
-- **Description:** Consumer-debt dispute pack generator. One paid call returns an 8-file pack: collector dispute letter, original-creditor dispute letter, CFPB complaints (collector + creditor), credit-bureau disputes, court-records search guide, action checklist, evidence inventory. FDCPA/FCRA-grounded; validated against real cases.
+- **Description:** Monitoring-grade dispute pack variant with endpoint-assurance verification checklist. One paid call returns the full evidence-ready pack.
 - **Pricing:** $0.50 USDC per call
 
-### Royal Ruby x402
+### TradingAgents x402
+- **Name:** TradingAgents x402
+- **URL:** https://tradingagents-x402.fly.dev
+- **Source:** https://github.com/bshelby88/tradingagents-x402
+- **Description:** Multi-agent LLM ticker consensus. Five specialist analysts (fundamentals, sentiment, news, technical) plus bullish-vs-bearish debate, trader synthesis, risk review, portfolio-manager BUY/HOLD/SELL. Powered by TauricResearch/TradingAgents (arXiv:2412.20138).
+- **Pricing:** $0.05 USDC per call
 
+### Royal Ruby x402
 - **Name:** Royal Ruby x402
 - **URL:** https://royal-ruby-x402.fly.dev
 - **Source:** https://github.com/bshelby88/royal-ruby-x402
-- **Description:** US consumer-rights law citation lookup. Returns citations + plain-English summaries of FCRA, FDCPA, TILA, state UDAP statutes, debt-collection rules, credit-reporting timelines, statute-of-limitations by state. Information-only — not legal advice. Useful for paralegals, journalists, dispute-letter bots.
+- **Description:** US consumer-rights law citation lookup. FCRA, FDCPA, TILA, state UDAP statutes, debt-collection rules, reporting timelines, statute-of-limitations by state. Information-only.
 - **Pricing:** $0.05 USDC per call
 
 ### Vault Pro x402
-
 - **Name:** Vault Pro x402
 - **URL:** https://vault-pro-x402.fly.dev
 - **Source:** https://github.com/bshelby88/vault-pro-x402
-- **Description:** Obsidian project + agent scaffolder. Two routes (scaffold-project, scaffold-agent), each returning complete markdown (frontmatter + Goal + Success criteria + Decomposition table + Hermes coordination notes) fitted to the Vault Pro 70-Templates structure.
+- **Description:** Obsidian project + agent scaffolder. Two routes returning complete markdown (frontmatter, Goal, Success criteria, Decomposition table, Hermes coordination notes) fitted to the Vault Pro 70-Templates structure.
 - **Pricing:** $0.05 USDC per call
 
-### Nano Banana x402
-
-- **Name:** Nano Banana x402
-- **URL:** https://nanobanana-x402.fly.dev
-- **Source:** https://github.com/bshelby88/nanobanana-x402
-- **Description:** Paid Gemini image generation. Wraps gemini-3.1-flash-image-preview with x402 micropayments. Two routes: generate-from-prompt and edit-existing-image. Returns base64 PNG. Supports 10 aspect ratios.
-- **Pricing:** $0.02 USDC per call
-
-### Power Pack x402
-
-- **Name:** Power Pack x402
-- **URL:** https://power-pack-x402.fly.dev
-- **Source:** https://github.com/bshelby88/power-pack-x402
-- **Description:** Outreach email scorer (Claude Haiku 4.5). Scores subject + body quality, predicted open rate, spam risk, tone, length, personalization, CTA clarity. Returns top-3 specific improvements + rewritten subject. Useful for sales/marketing/recruiting AI agents that need QA before sending.
-- **Pricing:** $0.01 USDC per call
+### Contract Eye x402
+- **Name:** Contract Eye x402
+- **URL:** https://contract-eye-x402.fly.dev
+- **Source:** https://github.com/bshelby88/contract-eye-x402
+- **Description:** Smart-contract risk scan by address: proxy patterns, ownership, mint/upgrade hooks, approval surfaces. For agents doing on-chain due diligence.
+- **Pricing:** $0.05 USDC per call
 
 ### SupraPack x402
-
 - **Name:** SupraPack x402
 - **URL:** https://suprapack-x402.fly.dev
 - **Source:** https://github.com/bshelby88/suprapack-x402
-- **Description:** Claude skill discovery over a 531-skill curated bundle. Keyword search returns top matching skills with full markdown content, quality score, categories, source repo. Optional filters: min_quality, categories array, limit. Useful for AI agents that need to discover and load specialized skills on-demand without bundling the full 15 MB skill library.
+- **Description:** Claude skill discovery over a 531-skill curated bundle. Returns matching skills with full markdown, quality score, categories, source repo. Filters: min_quality, categories, limit.
+- **Pricing:** $0.03 USDC per call
+
+### NFT-Alpha x402
+- **Name:** NFT-Alpha x402
+- **URL:** https://nft-alpha-x402.fly.dev
+- **Source:** https://github.com/bshelby88/nft-alpha-x402
+- **Description:** NFT collection signal: floor momentum, holder-concentration proxies, marketplace activity. One USDC-minimum call per collection.
+- **Pricing:** $0.02 USDC per call
+
+### Nano Banana x402
+- **Name:** Nano Banana x402
+- **URL:** https://nanobanana-x402.fly.dev
+- **Source:** https://github.com/bshelby88/nanobanana-x402
+- **Description:** Paid Gemini image generation (gemini-3.1-flash-image-preview). Generate from prompt or edit existing image. Returns base64 PNG, 10 aspect ratios.
+- **Pricing:** $0.01 USDC per call
+
+### Power Pack x402
+- **Name:** Power Pack x402
+- **URL:** https://power-pack-x402.fly.dev
+- **Source:** https://github.com/bshelby88/power-pack-x402
+- **Description:** Outreach email scorer (Claude Haiku 4.5). Scores subject + body, predicted open rate, spam risk, tone, personalization, CTA. Returns top-3 improvements + rewritten subject.
 - **Pricing:** $0.01 USDC per call
 
 ## 2. PRs already filed (track for merge)
@@ -73,54 +106,45 @@ Use the field values below for each service. Single-wallet attribution: `0x9e6A0
 
 ## 3. Daily reliability
 
-GitHub Actions cron `x402 daily Bazaar self-ping` (in `bshelby88/tradingagents-x402`) runs at 09:37 UTC, verifies all 7 endpoints are mainnet-correct, and emails on drift.
+GitHub Actions cron `x402 daily Bazaar self-ping` (in `bshelby88/tradingagents-x402`) verifies endpoints are mainnet-correct daily and reports drift. (Originally 7 endpoints; expand the job list to 13 — tracked in Fleet queue.)
 
-## 4. Twitter / X launch thread (draft below)
-
-Post manually or schedule via Blotato. Pinned tweet candidate.
+## 4. Twitter / X launch thread (schedule via Blotato)
 
 > **Tweet 1** (lead):
-> Shipped 7 paid x402 APIs in one week. All on Base mainnet, real USDC, agent-discoverable via the x402 Bazaar. No accounts, no API keys, no human in the loop.
+> Shipped 13 paid x402 APIs. All on Base mainnet, real USDC, agent-discoverable via the x402 Bazaar. No accounts, no API keys, no human in the loop.
 >
 > Portfolio → https://bshelby88.github.io/x402-portfolio/
 >
 > Thread 👇
 >
 > **Tweet 2:**
-> TradingAgents x402 → $1.00 USDC per ticker. Multi-agent LLM consensus (fundamentals + sentiment + news + technical + debate + risk + portfolio manager). Powered by TauricResearch/TradingAgents.
-> https://tradingagents-x402.fly.dev
+> BriefSnap → $1.00. Summarize / extract-actions / eli5 / compare-docs. One call turns any document into a brief with action items.
+> https://briefsnap-x402.fly.dev
 >
 > **Tweet 3:**
-> Sentry Forge x402 → $0.50 USDC per call. Generates an 8-file consumer-debt dispute pack (FDCPA/FCRA collector letters, CFPB complaints, bureau disputes, action checklist, evidence inventory).
-> https://sentry-forge-x402.fly.dev
+> Royal-Feel → $2.00. Copy feel-linter: tone, spam-risk, CTA clarity, per-line rewrites. Batch endpoint for variants.
+> https://royal-feel-x402.fly.dev
 >
 > **Tweet 4:**
-> Royal Ruby x402 → $0.05 USDC per call. US consumer-rights law citations (FCRA, FDCPA, TILA, state UDAP, debt-collection). Information-only, not legal advice. For paralegals and dispute-letter bots.
-> https://royal-ruby-x402.fly.dev
+> Dispute Forge → $0.75. Full consumer-debt dispute pack (FDCPA/FCRA): letters, CFPB complaints, bureau disputes, evidence inventory.
+> https://dispute-forge-x402.fly.dev
 >
 > **Tweet 5:**
-> Vault Pro x402 → $0.05 USDC per call. Obsidian project + agent scaffolder. Returns full markdown templates with frontmatter, decomposition tables, and Hermes coordination notes.
-> https://vault-pro-x402.fly.dev
+> Sentry Forge → $0.50. Monitoring-grade dispute pack with verification checklist.
+> https://sentry-forge-x402.fly.dev
 >
 > **Tweet 6:**
-> Nano Banana x402 → $0.02 USDC per call. Paid Gemini image generation (generate or edit). gemini-3.1-flash-image-preview, 10 aspect ratios.
-> https://nanobanana-x402.fly.dev
+> TradingAgents → $0.05. Five analyst agents + debate + risk review + portfolio-manager BUY/HOLD/SELL.
+> https://tradingagents-x402.fly.dev
 >
 > **Tweet 7:**
-> Power Pack x402 → $0.01 USDC per call. Outreach email scorer (Claude Haiku 4.5). Scores subject/body/open rate/spam/CTA, returns concrete fixes + rewritten subject.
-> https://power-pack-x402.fly.dev
+> Royal Ruby → $0.05. US consumer-rights law citations (FCRA/FDCPA/TILA/state UDAP). Contract Eye → $0.05. Smart-contract risk scan by address.
+> https://royal-ruby-x402.fly.dev · https://contract-eye-x402.fly.dev
 >
 > **Tweet 8:**
-> SupraPack x402 → $0.01 USDC per call. Claude skill discovery over 531 curated skills. No LLM cost = 99.9% gross margin. Built for agents that need to load specialized skills on demand.
-> https://suprapack-x402.fly.dev
+> Vault Pro → $0.05. Obsidian scaffolder. SupraPack → $0.03. 531-skill discovery. NFT-Alpha → $0.02. Nano Banana → $0.01. Power Pack → $0.01.
 >
 > **Tweet 9** (close):
-> Everything ships from one wallet (0x9e6A...71770), one architecture (`@x402/express` + CDP facilitator), one repo per service. Sources: https://github.com/bshelby88
+> Everything ships from one wallet (0x7861…1393), one architecture (`@x402/express` + CDP facilitator), one repo per service. Sources: https://github.com/bshelby88
 >
 > If you build agents, try one. Settles in ~2 seconds.
-
-## 5. Community posts (optional)
-
-- Coinbase Discord — `#x402` channel (use Tweet 1 as anchor)
-- A2A / x402 Foundation Telegram
-- Reddit `/r/x402` (only if it exists — check first, posting to a non-existent sub fails silently)
